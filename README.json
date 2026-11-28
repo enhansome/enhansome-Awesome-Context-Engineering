@@ -36,11 +36,11 @@
             "id": 1188762020,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T21:21:10Z",
-            "open_issues": 208,
+            "last_commit": "2026-11-28T21:20:22Z",
+            "open_issues": 207,
             "owner": "sipyourdrink-ltd",
             "repo": "bernstein",
-            "stars": 1229,
+            "stars": 1230,
             "topics": [
               "agent-fleet",
               "agent-governance",
@@ -69,7 +69,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T22:47:01.545Z",
+    "last_updated": "2026-11-28T21:48:17.611Z",
     "original_repository_info": {
       "archived": false,
       "description": " 🔥 Comprehensive survey on Context Engineering: from prompt engineering to production-grade AI systems. hundreds of papers, frameworks, and  implementation guides for LLMs and AI agents.",
@@ -78,10 +78,10 @@
       "language": null,
       "license": "MIT",
       "last_commit": "2026-05-28T05:40:26Z",
-      "open_issues": 86,
+      "open_issues": 85,
       "owner": "Meirtz",
       "repo": "Awesome-Context-Engineering",
-      "stars": 3342,
+      "stars": 3345,
       "topics": [
         "agent",
         "agentic-ai",
