@@ -19,7 +19,7 @@
             "open_issues": 3,
             "owner": "jasontang-ai",
             "repo": "Context-Engineering",
-            "stars": 9288,
+            "stars": 9292,
             "topics": []
           },
           "first_seen": "2026-08-28T23:35:06.512Z"
@@ -36,11 +36,11 @@
             "id": 1188762020,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T01:37:40Z",
-            "open_issues": 193,
+            "last_commit": "2026-12-02T02:02:00Z",
+            "open_issues": 195,
             "owner": "sipyourdrink-ltd",
             "repo": "bernstein",
-            "stars": 1231,
+            "stars": 1228,
             "topics": [
               "agent-fleet",
               "agent-governance",
@@ -69,7 +69,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T04:47:41.121Z",
+    "last_updated": "2026-12-02T12:32:10.951Z",
     "original_repository_info": {
       "archived": false,
       "description": " 🔥 Comprehensive survey on Context Engineering: from prompt engineering to production-grade AI systems. hundreds of papers, frameworks, and  implementation guides for LLMs and AI agents.",
@@ -78,7 +78,7 @@
       "language": null,
       "license": "MIT",
       "last_commit": "2026-05-28T05:40:26Z",
-      "open_issues": 87,
+      "open_issues": 88,
       "owner": "Meirtz",
       "repo": "Awesome-Context-Engineering",
       "stars": 3343,
